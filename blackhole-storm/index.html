@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackhole Storm, a black hole game by Lias Labs</title>
+<meta name="description" content="Blackhole Storm is a black hole game for Android by Lias Labs. Drag a black hole through a universe built from real Hubble and James Webb images, swallow planets and stars, and grow it into a quasar.">
+<meta name="theme-color" content="#03040a">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="canonical" href="https://liaslabs.me/blackhole-storm/">
+<meta property="og:title" content="Blackhole Storm">
+<meta property="og:description" content="Drag a black hole through a universe built from real Hubble and James Webb images, and grow it into a quasar.">
+<meta property="og:image" content="https://liaslabs.me/blackhole-storm/img/hero.jpg">
+<meta property="og:url" content="https://liaslabs.me/blackhole-storm/">
+<style>
+@font-face{font-family:"Plex Condensed";src:url(../fonts/ibm-plex-sans-condensed-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Condensed";src:url(../fonts/ibm-plex-sans-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Plex";src:url(../fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url(../fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --void:#03040a;--panel:#0c0e1a;--ink:#e9ecf5;--dim:#9aa0b6;--gold:#f2c46d;--ember:#e8873a;--line:rgba(242,196,109,.25);
+  --fd:"Plex Condensed","IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --fb:"Plex","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--void)}
+body{margin:0;background:var(--void);color:var(--ink);font:17px/1.6 var(--fb);-webkit-text-size-adjust:100%}
+a{color:var(--gold);text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 19px/1 var(--fd);letter-spacing:.3px}
+.brand img{width:36px;height:36px;border-radius:9px}
+.top nav{display:flex;gap:18px;font-size:15px}
+.top nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.top nav a[aria-current]{color:var(--gold);border-color:var(--gold)}
+
+.hero{margin:4px 0 0}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1024/500;border-radius:18px;border:1px solid var(--line)}
+h1{font:700 clamp(34px,7vw,52px)/1.05 var(--fd);margin:28px 0 10px;letter-spacing:.2px}
+.lead{font-size:19px;color:var(--ink);max-width:62ch;margin:0 0 22px}
+.by{color:var(--dim)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:12px;font:600 17px/1 var(--fd);letter-spacing:.3px;text-decoration:none}
+.btn.primary{background:linear-gradient(180deg,#f7d48a,var(--gold) 55%,var(--ember));color:#1b1206}
+.btn.ghost{color:var(--ink);border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.btn svg{width:20px;height:20px;flex:none}
+
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;margin:40px -16px 0;padding:0 16px 8px}
+.shots figure{margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:var(--panel)}
+.shots figcaption{font-size:14px;color:var(--dim);margin-top:8px;line-height:1.35}
+
+section.block{margin:48px 0 0}
+h2{font:700 26px/1.15 var(--fd);margin:0 0 14px;letter-spacing:.2px}
+ul.game{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.game li{padding-left:22px;position:relative;max-width:66ch}
+ul.game li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 50% 50%,var(--void) 32%,var(--gold) 36%,var(--ember) 70%,transparent 74%)}
+
+.data{background:var(--panel);border:1px solid var(--gold);border-radius:18px;padding:22px 20px 8px}
+.data h2{color:var(--gold)}
+.data p{margin:0 0 14px;max-width:66ch}
+.data .links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:4px 0 14px;font-weight:600}
+
+footer{margin:56px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:10px}
+footer a{color:var(--ink)}
+footer p{margin:0 0 6px}
+@media (min-width:700px){.shots{margin:44px 0 0;padding:0;overflow:visible}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="icons/icon-192.png" alt="" width="36" height="36">Blackhole Storm</a>
+    <nav aria-label="Site"><a href="privacy.html">Privacy policy</a></nav>
+  </header>
+
+  <main>
+    <div class="hero"><img src="img/hero.jpg" alt="Blackhole Storm: a black hole surrounded by planets, with the game's name in gold letters" width="1024" height="500"></div>
+
+    <h1>Blackhole Storm</h1>
+    <p class="lead">A black hole game for Android <span class="by">by Lias Labs</span>. Drag a black hole with one finger through a universe built from real Hubble and James Webb images, swallow anything smaller than you, and grow it into a quasar.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.liaslabs.blackholestorm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l.1.1 9.2-9.2v-.6L4.3 2.5l-.1.1Zm12.4 12.8-3.1-3.1v-.6l3.1-3.1.1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2.1-.1.3Zm-.1.1L13.4 12 4.2 21.4c.4.4.9.4 1.6.1l10.7-6Zm0-7L5.8 2.4c-.7-.4-1.2-.3-1.6.1l9.2 9.5 3.1-3.5Z"/></svg>Get it on Google Play</a>
+      <a class="btn ghost" href="https://liaslabs.github.io/blackhole-storm/">Play in your browser</a>
+    </div>
+
+    <div class="shots" role="list" aria-label="Screenshots">
+      <figure role="listitem"><img src="img/play.jpg" alt="A black hole swallowing planets in a nebula" width="540" height="960" loading="lazy"><figcaption>Drag, swallow, grow</figcaption></figure>
+      <figure role="listitem"><img src="img/boss.jpg" alt="A boss fight against a giant planet" width="540" height="960" loading="lazy"><figcaption>A boss every 10 levels</figcaption></figure>
+      <figure role="listitem"><img src="img/map.jpg" alt="The level map with stars on each level" width="540" height="960" loading="lazy"><figcaption>Five regions on the map</figcaption></figure>
+      <figure role="listitem"><img src="img/lab.jpg" alt="The Laboratory, where the black hole is upgraded" width="540" height="960" loading="lazy"><figcaption>Upgrades in the Laboratory</figcaption></figure>
+    </div>
+
+    <section class="block" aria-labelledby="h-game">
+      <h2 id="h-game">What you do in the game</h2>
+      <ul class="game">
+        <li>Play short levels with one finger: drag the black hole, swallow what is smaller, dodge meteors.</li>
+        <li>Cross five regions linked by warp gates and beat a boss every 10 levels.</li>
+        <li>Play Live Showdown 1v1, or team up against bosses in Cosmic Arena.</li>
+        <li>Join a fleet with friends and race other fleets every weekend.</li>
+        <li>Survive the Daily Storm, the same run for everyone, with a world ranking.</li>
+        <li>No account needed. It plays offline and speaks 10+ languages.</li>
+      </ul>
+    </section>
+
+    <section class="block data" aria-labelledby="h-data">
+      <h2 id="h-data">Your data</h2>
+      <p>Blackhole Storm has no accounts. Your progress stays on your phone.</p>
+      <p>If your phone is signed in to Google Play Games, the Android app uses it for achievements and to back up your save to Google Play Games, inside your own Google account. That backup never reaches our server, and we cannot see it.</p>
+      <p>The Android app shows ads through Google AdMob. The web version has no ads. We do not sell your data.</p>
+      <div class="links"><a href="privacy.html">Read the privacy policy</a><a href="privacy.html#delete">Delete your data</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="row"><a href="privacy.html">Privacy policy</a><a href="mailto:liaslabs.games@gmail.com">Contact</a><a href="https://play.google.com/store/apps/details?id=com.liaslabs.blackholestorm">Google Play</a></div>
+    <p>© 2026 <a href="../">Lias Labs</a>. More games at <a href="../">liaslabs.me</a>.</p>
+    <p>Space images: NASA, ESA, CSA, STScI (CC BY 4.0). Planet textures: Solar System Scope (CC BY 4.0).</p>
+  </footer>
+</div>
+</body>
+</html>
