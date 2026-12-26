@@ -9,6 +9,9 @@ olmasını istedi (`*.github.io` kabul edilmedi).
 - `index.html`: Lias Labs ana sayfası, oyunların listesi.
 - `blackhole-storm/`: Blackhole Storm sayfası ve gizlilik politikası (`blackhole-storm/privacy.html`). Google Cloud
   projesi `blackhole-storm-play` › Branding'deki ana sayfa ve gizlilik adresleri bunlardır; adresleri değiştirme.
+- `eat-up-sweetie/`: Eat Up, Sweetie! (Ye Evladım!) sayfası ve gizlilik politikası. Google Cloud projesi `eat-up-sweetie-play` ›
+  Branding'de kullanılır; adresleri değiştirme. `privacy.html`'in kaynağı `liaslabs/grandma-says-eat` › `site/privacy.html`;
+  `liaslabs.github.io/eat-up-sweetie/privacy.html` ile üç kopya aynı kalmalı.
 - `fonts/`: IBM Plex Sans ve IBM Plex Sans Condensed (latin, SIL OFL 1.1, `fonts/OFL.txt`).
 - `games/`: ana sayfadaki oyun simgeleri.
 - `CNAME`: özel alan adı. **Silme** (silinirse site `liaslabs.me`'den düşer).
