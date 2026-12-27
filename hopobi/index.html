@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hopobi: Jump &amp; Flip, a 3D obby game by Lias Labs</title>
+<meta name="description" content="Hopobi: Jump &amp; Flip is a 3D obby for Android by Lias Labs. Run, flip and climb through twelve worlds above the clouds, with seven towns and a water park to explore.">
+<meta name="theme-color" content="#2f8cf0">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="canonical" href="https://liaslabs.me/hopobi/">
+<meta property="og:title" content="Hopobi: Jump &amp; Flip">
+<meta property="og:description" content="Run, flip and climb through twelve worlds above the clouds. A 3D obby with towns to explore.">
+<meta property="og:image" content="https://liaslabs.me/hopobi/img/hero.jpg">
+<meta property="og:url" content="https://liaslabs.me/hopobi/">
+<style>
+@font-face{font-family:"Lilita One";src:url(../fonts/lilita-one-latin.woff2) format("woff2");font-display:swap}
+:root{--bg:#e9f4ff;--card:#fff;--ink:#1c2b4a;--dim:#4d5d82;--acc:#1f55d6;--line:#bcd8f7;--sun:#ffd23f;--ff:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fd:"Lilita One",var(--ff)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--ff);-webkit-text-size-adjust:100%}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:3px solid #d6246e;outline-offset:3px;border-radius:6px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:400 21px/1.1 var(--fd)}
+.brand img{width:36px;height:36px;border-radius:9px}
+.top nav a{font-size:15px;white-space:nowrap}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1024/500;border-radius:20px}
+h1,h2{font-family:var(--fd);font-weight:400;color:var(--acc);text-wrap:balance}
+h1{font-size:clamp(34px,7vw,50px);line-height:1.08;margin:28px 0 10px}
+h2{font-size:27px;line-height:1.2;margin:0 0 12px}
+.lead{font-size:19px;margin:0 0 18px;max-width:62ch}
+.by{color:var(--dim)}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.state{margin:0;padding:9px 16px;border-radius:12px;background:var(--sun);color:#33270a;font-weight:600;font-size:16px}
+.go a{font-weight:600;padding:9px 0}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,430px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;margin:36px -16px 0;padding:0 16px 8px}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;scroll-snap-align:start}
+section{margin:44px 0 0}
+ul{margin:0;padding-left:22px;max-width:66ch}
+li{margin:6px 0}
+p{margin:0 0 14px;max-width:66ch}
+.data{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 20px 8px}
+.data .links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:4px 0 14px;font-weight:600}
+.tr{border-top:2px solid var(--line);padding-top:32px}
+footer{margin:48px 0 0;padding:22px 0 40px;border-top:2px solid var(--line);color:var(--dim);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:10px}
+footer p{margin:0}
+@media (min-width:760px){.shots{grid-auto-flow:row;grid-template-columns:repeat(2,1fr);grid-auto-columns:auto;margin:40px 0 0;padding:0;overflow:visible}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="36" height="36">Hopobi</a>
+    <nav aria-label="Site"><a href="privacy.html#en">Privacy policy</a></nav>
+  </header>
+
+  <main>
+    <div class="hero"><img src="img/hero.jpg" alt="Hopobi: Jump &amp; Flip. Three friends ride a roller coaster above a fun park in the clouds" width="1024" height="500"></div>
+
+    <h1>Hopobi: Jump &amp; Flip</h1>
+    <p class="lead">A 3D obby for Android <span class="by">by Lias Labs</span>. Run, flip and glide across floating islands, climb twelve worlds above the clouds, then take a break in town or at the water park.</p>
+    <div class="go">
+      <p class="state">In testing, coming soon to Google Play</p>
+      <a href="https://www.youtube.com/watch?v=QUGK8rYM38o">Watch the trailer</a>
+    </div>
+
+    <div class="shots">
+      <img src="img/sky.jpg" alt="Two friends with butterfly wings jump off a cloud tower" width="960" height="540">
+      <img src="img/aquapark.jpg" alt="Zooming down a water slide towards the pool" width="960" height="540" loading="lazy">
+      <img src="img/dino.jpg" alt="Meeting a friendly dinosaur in Dino Valley" width="960" height="540" loading="lazy">
+      <img src="img/kart.jpg" alt="Driving a red kart on the ring road" width="960" height="540" loading="lazy">
+      <img src="img/space.jpg" alt="Gliding between planets in the Space world" width="960" height="540" loading="lazy">
+      <img src="img/lava.jpg" alt="A flaming wing in the Volcano world" width="960" height="540" loading="lazy">
+    </div>
+
+    <section aria-labelledby="h-game">
+      <h2 id="h-game">What you do in the game</h2>
+      <ul>
+        <li>Climb twelve worlds made of islands: Sky Towers, Deep Sea, Dino Valley, Space and more. You choose the way.</li>
+        <li>Double jump, slide, swing on ropes, bounce on trampolines and ride a turtle.</li>
+        <li>Explore seven towns: deliver pizza, build a snowman, scoop ice cream, look after your garden.</li>
+        <li>Drive your kart, ride the roller coaster and splash into the pool on Fun Park Island.</li>
+        <li>Dress your character, pick wings and pets, and build a course of your own.</li>
+        <li>No chat and no account. It plays offline, in 11 languages.</li>
+      </ul>
+    </section>
+
+    <section class="data" aria-labelledby="h-data">
+      <h2 id="h-data">For parents</h2>
+      <p>Hopobi never asks for a name, an age or an e-mail address. Progress stays on the phone, and players cannot write to each other.</p>
+      <p>Our server only gets anonymous play counts, error notes and invite codes.</p>
+      <p>The Android app can show rewarded videos through Google AdMob. They only open when the player taps the button. We treat every player as a child, so ads are not personalised.</p>
+      <div class="links"><a href="privacy.html#en">Read the privacy policy</a><a href="privacy.html#delete">Delete your data</a></div>
+    </section>
+
+    <section class="tr" lang="tr" aria-labelledby="h-tr">
+      <h2 id="h-tr">Hopobi: Jump &amp; Flip</h2>
+      <p>Bulutların üstünde süzülen adalarda koş, takla at ve süzül! On iki dünyaya tırman, yedi kasabayı gez, kartınla dolaş, aquaparkta kaydıraktan havuza kay.</p>
+      <p>Android telefonlar için. Sohbet yok, hesap gerekmez, internetsiz de oynanır. Oyun test aşamasında, yakında Google Play’de. <a href="privacy.html#tr">Gizlilik politikası</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="row"><a href="privacy.html#en">Privacy policy</a><a href="mailto:liaslabs.games@gmail.com?subject=Hopobi">Contact</a></div>
+    <p>© 2026 <a href="../">Lias Labs</a>. More games at <a href="../">liaslabs.me</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
